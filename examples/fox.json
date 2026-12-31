@@ -1,0 +1,24 @@
+{
+  "size": [512, 512],
+  "palette": {"fur": "#E8743B", "dark": "#B9502A", "cream": "#FBE9D3", "ink": "#33231F", "floor": "#EBDCC8"},
+  "parts": [
+    {"id": "floor", "shape": "ellipse", "at": [250, 458], "size": [400, 36], "fill": "floor"},
+    {"id": "tail", "shape": "limb", "points": [[206, 430, 20], [130, 432, 34], [72, 376, 44], [70, 290, 34], [112, 226, 0]], "fill": "fur", "shade": 0.12},
+    {"id": "tail-tip", "shape": "blob", "points": [[20, 312, 0], [52, 296], [78, 312], [104, 290], [130, 300, 0], [130, 200, 0], [20, 200, 0]], "fill": "cream", "in": "tail"},
+    {"id": "far-leg", "shape": "limb", "points": [[318, 300, 24], [326, 380, 17], [330, 440, 14], [350, 446, 13]], "fill": "dark"},
+    {"id": "body", "shape": "blob", "points": [[262, 190], [318, 226], [338, 300], [316, 380], [292, 452, 0.4], [190, 456, 0.5], [160, 400], [180, 310], [222, 236]], "fill": "fur", "shade": 0.1},
+    {"id": "chest", "shape": "blob", "points": [[290, 200], [350, 230], [352, 310], [312, 356], [296, 300], [280, 250]], "fill": "cream", "in": "body"},
+    {"id": "haunch", "shape": "blob", "points": [[196, 332], [250, 344], [270, 400], [252, 452, 0.5], [180, 456, 0.5], [156, 400]], "fill": "fur", "shade": 0.08},
+    {"id": "hind-paw", "shape": "limb", "points": [[206, 446, 13], [280, 447, 12]], "fill": "ink"},
+    {"id": "near-leg", "shape": "limb", "points": [[290, 300, 26], [294, 380, 18], [294, 440, 14], [314, 446, 13]], "fill": "fur"},
+    {"id": "near-sock", "shape": "box", "at": [306, 440], "size": [80, 70], "fill": "ink", "in": "near-leg"},
+    {"id": "far-ear", "shape": "polygon", "points": [[296, 130], [322, 50], [350, 126]], "round": 8, "fill": "dark"},
+    {"id": "head", "shape": "blob", "points": [[232, 176], [246, 122], [300, 100], [350, 122], [384, 160], [436, 184, 0.6], [434, 200, 0.6], [376, 226], [310, 246], [252, 226]], "fill": "fur", "shade": 0.07},
+    {"id": "cheek", "shape": "blob", "points": [[232, 230, 0], [284, 206], [330, 196], [372, 180], [460, 180, 0], [460, 270, 0], [232, 270, 0]], "fill": "cream", "in": "head"},
+    {"id": "near-ear", "shape": "polygon", "points": [[240, 146], [246, 44], [304, 112]], "round": 8, "fill": "fur"},
+    {"id": "inner-ear", "shape": "polygon", "points": [[254, 128], [256, 74], [286, 112]], "round": 6, "fill": "ink"},
+    {"id": "nose", "shape": "ellipse", "at": [434, 188], "size": [28, 22], "fill": "ink"},
+    {"id": "eye", "shape": "ellipse", "at": [342, 162], "size": [16, 22], "fill": "ink"},
+    {"id": "glint", "shape": "ellipse", "at": [345, 157], "size": [6, 7], "fill": "#FFFFFF"}
+  ]
+}
