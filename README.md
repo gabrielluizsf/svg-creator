@@ -6,7 +6,7 @@ calcula as curvas, desenha e diz em texto o que está errado: parte solta, corta
 
 ## Instalar
 
-Precisa do [Go](https://go.dev/dl/) 1.26 ou mais novo. O [Blender](https://www.blender.org/) é opcional.
+Precisa do [Go](https://go.dev/dl/) 1.27.5 ou mais novo; um Go mais antigo (desde o 1.21) baixa essa versão sozinho. O [Blender](https://www.blender.org/) é opcional.
 
     git clone https://github.com/gabrielluizsf/svg-creator
     cd svg-creator
