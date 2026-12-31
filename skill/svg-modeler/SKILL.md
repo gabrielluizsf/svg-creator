@@ -35,6 +35,8 @@ Só diga que terminou depois de a última rodada sair sem problemas.
 svgm build desenho.json -o desenho.svg -png desenho.png
 ```
 
+É leve (menos de 1 segundo): rode **direto, sem o `heavy`**, que só serve para o Blender e faria você esperar numa fila.
+
 ```json
 {
   "size": [512, 512],

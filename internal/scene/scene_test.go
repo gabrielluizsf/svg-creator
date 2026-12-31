@@ -25,6 +25,7 @@ func make1(t *testing.T, parts string) (draw.Drawing, error) {
 func TestMistakesAreExplained(t *testing.T) {
 	for parts, want := range map[string]string{
 		`{"id":"x","shape":"ellipse","at":[1,1],"size":[5,5],"fil":"a"}`:                                           "unknown field",
+		`{"id":"x","shape":"line","points":[[1,1],[9,9]],"stroke":"ink","fill":"a"}`:                               "\"stroke\" cannot be a string here: it must be a number",
 		`{"id":"x","shape":"star","fill":"a"}`:                                                                     "does not exist",
 		`{"id":"x","shape":"ellipse","fill":"a"}`:                                                                  "needs",
 		`{"id":"x","shape":"ellipse","at":[1,1],"size":[5,5],"fill":"b"}`:                                          "not in the palette",
