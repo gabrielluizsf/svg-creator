@@ -24,7 +24,7 @@ Na dúvida, use A.
 3. **Escreva o arquivo e rode** com `-png`. Primeiro só as partes grandes; acerte a silhueta; depois os detalhes.
 4. **Leia a saída.** Ela traz os problemas, a caixa real de cada parte e um mapa em letras do que se vê. Se você consegue ver imagens, abra também o PNG: à direita ele mostra o desenho pequeno, em fundo claro e escuro.
    Linhas `look at this:` mostram buracos por onde aparece o fundo. Feche, a não ser que ele exista de verdade (asa de xícara, vão entre as pernas).
-5. **Corrija e rode de novo**, até sair `no problems found`. Faça no mínimo 2 rodadas depois da primeira: na segunda, compare com as marcas do passo 1 e melhore a que estiver mais fraca.
+5. **Corrija e rode de novo**, até sair `no problems found`. Mude só as linhas das partes erradas, com a ferramenta de edição; **não reescreva o arquivo inteiro**, que é lento e estraga o que já estava bom. Faça no mínimo 2 rodadas depois da primeira: na segunda, compare com as marcas do passo 1 e melhore a que estiver mais fraca.
 6. Entregue o `.svg` e guarde o `.json` ou `.py` ao lado: é nele que se faz qualquer mudança. Nunca edite o SVG gerado.
 
 Só diga que terminou depois de a última rodada sair sem problemas.
@@ -84,6 +84,7 @@ No topo do arquivo também cabem `background` (cor de fundo) e `light` (de onde 
 - **Pata de ave** é curta e grossa o bastante para se ver, começa dentro do corpo e termina com os dedos por cima do galho.
 - **Longe é mais escuro.** Perna, braço e orelha do lado de lá vêm antes na lista e com a cor mais escura.
 - **Varie os tamanhos.** Uma forma grande, algumas médias, poucas pequenas. Tudo igual fica sem graça.
+- **Cena com fundo:** 3 a 5 camadas, do céu ao chão, cada uma um pouco mais escura ou mais viva que a de trás; o personagem é o que mais contrasta. Complete com detalhes pequenos e repetidos (nuvens, capim, pedras, árvore ao longe menor que o personagem), sem encostar no rosto.
 - **Olho:** elipse escura e um brilho branco pequeno no alto. Os dois olhos no mesmo y.
 - **Cores:** uma principal, uma mais escura dela, uma clara, uma quase preta (não `#000000`) e uma de destaque.
 - **Ícone:** `size` `[24, 24]`, desenho entre 2 e 22, todos os traços com o mesmo `stroke` (2), sem `shade`, no máximo 5 partes. Círculo um pouco maior que quadrado (20 contra 18) para parecerem iguais.
