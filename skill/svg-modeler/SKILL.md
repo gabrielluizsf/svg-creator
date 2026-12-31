@@ -129,4 +129,4 @@ Exemplo completo: `examples/fox3d.py`, na pasta desta skill.
 
 - `svgm: ...` com código 2: o arquivo tem erro e a mensagem diz qual parte. Corrija só aquilo.
 - Código 1: desenhou, mas há problemas na lista. Resolva um por um.
-- `svgm: command not found`: diga ao usuário para rodar o `install.sh` (ou `install.ps1`, no Windows) do projeto. Não volte a escrever paths à mão sem avisar.
+- `svgm: command not found`: diga ao usuário para instalar com o comando que está em https://github.com/gabrielluizsf/svg-creator. Não volte a escrever paths à mão sem avisar.
